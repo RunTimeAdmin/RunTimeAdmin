@@ -44,4 +44,14 @@ How they fit: **Nooscape** shows what the public record says about an agent. **S
 | **[IronDAG](https://github.com/RunTimeAdmin/IronDAG)** | A BlockDAG Layer 1 where transactions, blocks, peer identities and the P2P key exchange are all post-quantum (ML-DSA, ML-KEM-1024, no classical fallback). Public testnet only. |
 | **[ai-engineering-labs](https://github.com/RunTimeAdmin/ai-engineering-labs)** | Seven offline AI labs for network and security engineers, with the attacks built in: prompt injection in FortiGate logs, a poisoned runbook, red-team attacks on an approval gate. No API key needed. |
 
+## Support
+
+If a tool here saved you trouble, you can leave a tip. Never expected.
+
+| Chain | Address | Explorer |
+| --- | --- | --- |
+| Solana | `FVD1qXJSkf6WRYrbq158BFEjgxAXD2E66YzZ2u8Zdwy7` | [Solscan](https://solscan.io/account/FVD1qXJSkf6WRYrbq158BFEjgxAXD2E66YzZ2u8Zdwy7) |
+| Ethereum | `0x7E3288657e3E88c5E82FA6E9265507639FA798E3` | [Etherscan](https://etherscan.io/address/0x7E3288657e3E88c5E82FA6E9265507639FA798E3) |
+| Bitcoin | `bc1qm65vq8lfg4gemmgf3kx7ckhpj5st33emeszp03` | [mempool.space](https://mempool.space/address/bc1qm65vq8lfg4gemmgf3kx7ckhpj5st33emeszp03) |
+
 Contact: `david@runtimeadmin.com`
