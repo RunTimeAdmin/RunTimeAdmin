@@ -1,4 +1,4 @@
-# David C (`DC`)
+# DC
 
 **CCIE #14019** · building trust and security tooling for autonomous agents, software supply chains and networks.
 
