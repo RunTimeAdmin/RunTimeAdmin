@@ -29,12 +29,13 @@ Tooling hub: [runtimeadmin.com](https://runtimeadmin.com) · Security news: [Inf
 
 How they fit: **Nooscape** shows what the public record says about an agent. **Sigvara** gives it on-chain standing. **The Agent Bureau** adds what other businesses report about the operator, each report signed and sealed in **CounterAudit**. **Countersig** is a separate hosted identity product and does not write Sigvara state.
 
-## Smart contracts and tokens
+## Smart contracts, tokens and RPC
 
 | Project | What it is |
 | --- | --- |
 | **[counterscarp](https://github.com/RunTimeAdmin/counterscarp)** | Smart contract triage for EVM and Solana. Runs Slither and other analyzers beside its own rules and says which ones ran, failed or were skipped. [counterscarp.io](https://counterscarp.io) |
 | **[ScarpShield](https://github.com/RunTimeAdmin/ScarpShield)** | Self-hosted alerts when a watched contract is upgraded, paused or changes owner. No account, no API key. |
+| **[FateMap](https://github.com/RunTimeAdmin/fatemap)** | Checks whether your Solana RPC providers share a node or a hosting network, so you know which ones would fail together. Free and self-hosted. [fatemap.dev](https://fatemap.dev) |
 | **[ScamHound](https://github.com/RunTimeAdmin/ScamHound)** | Rug-risk checks for Solana tokens that cite the source of every number and reject any AI summary that states a figure not in the evidence. |
 
 ## Research and teaching
