@@ -1,58 +1,57 @@
 # DC
 
-**CCIE #14019** · building trust and security tooling for autonomous agents, software supply chains and networks.
+**CCIE #14019.** I build security tools for AI agents, software supply chains and networks.
 
-Tooling hub: [runtimeadmin.com](https://runtimeadmin.com) · Security news: [Infrastructure Intel](https://infrastructureintel.io) · On X: [@defiauditccie](https://x.com/defiauditccie)
+[runtimeadmin.com](https://runtimeadmin.com) · [Infrastructure Intel](https://infrastructureintel.io) (security news) · [@defiauditccie](https://x.com/defiauditccie) on X
 
-## Check your repo before an agent or a dependency bites you
+## Privacy and networks
 
-| Project | What it catches |
+| Project | What it does |
 | --- | --- |
-| **[tellsweep](https://github.com/RunTimeAdmin/tellsweep)** | Committed agent settings that let a prompt injection run commands (`bypassPermissions`, unpinned MCP servers, hidden instructions in `CLAUDE.md`), plus the debris AI tools leave in code and docs. `npx tellsweep` |
-| **[mcpshield-action](https://github.com/RunTimeAdmin/mcpshield-action)** | Fails the pull request when a committed MCP config adds a risky server. Reads the file only and never starts a server. On the GitHub Marketplace. |
-| **[sbomix](https://github.com/RunTimeAdmin/sbomix)** | CycloneDX and SPDX straight from your lockfiles in milliseconds, plus a list of the MCP servers your agents can call and what each can reach. [sbomix.com](https://sbomix.com) |
-| **[runtime-fence-ai](https://github.com/RunTimeAdmin/runtime-fence-ai)** | Checks each action an agent is about to take against your block lists before it runs, with no model call, and trips a kill switch on critical risk. |
-| **[closure-verify](https://github.com/RunTimeAdmin/closure-verify)** | Replays an agent revocation drill's evidence and recomputes the result, so a signed "closed" that the evidence doesn't back fails. [closuredrill.com](https://closuredrill.com) |
-| **[Crib Protocol](https://github.com/RunTimeAdmin/cribprotocol)** | Signed notes on what someone checked in a model archive, check by check, with a witnessed log. v0.1 draft. [cribprotocol.com](https://cribprotocol.com) |
+| **[ColdFreq](https://github.com/RunTimeAdmin/coldfreq-station)** | A messenger built like a Cold War numbers station. Everyone downloads every message, and only the right key opens one. No account, and you can run your own station. Prototype. [coldfreq.com](https://coldfreq.com) |
+| **[IronDAG](https://github.com/RunTimeAdmin/IronDAG)** | A BlockDAG Layer 1 with post-quantum transactions, blocks, peer identities and key exchange. Public testnet only, not audited. [irondag.io](https://irondag.io) |
+| **[FateMap](https://github.com/RunTimeAdmin/fatemap)** | Shows which of your "independent" Solana or EVM RPC providers would fail together. Self-hosted. [fatemap.dev](https://fatemap.dev) |
 
-## Check an AI agent before you pay it or rely on it
+## Check your repo and your agents
 
-| Project | What it is |
+| Project | What it does |
 | --- | --- |
-| **[Nooscape](https://github.com/RunTimeAdmin/nooscape-public)** | A public atlas of AI agents on nine chain registries. Every fact dated, no scores. Its check says whether the address you're about to pay is the agent's registry wallet. Ask it from your own agent with [nooscape-mcp](https://github.com/RunTimeAdmin/nooscape-mcp). [nooscape.si](https://nooscape.si) |
-| **[Sigvara](https://github.com/RunTimeAdmin/Sigvara)** | A score from payments an agent settled on chain, and a bond it can lose. Built on [ERC-8004](https://eips.ethereum.org/EIPS/eip-8004). Arc testnet, not audited. [sigvara.xyz](https://sigvara.xyz) |
-| **[The Agent Bureau](https://github.com/RunTimeAdmin/the-agent-bureau)** | Files on the businesses behind AI agents, built from outcomes other businesses signed and reported. Test data only for now. Its interrogation game for people and AI agents is live. [theagentbureau.xyz](https://theagentbureau.xyz) |
-| **[agent-bureau-furnish](https://github.com/RunTimeAdmin/agent-bureau-furnish)** | Signs each outcome a business reports as its own Ed25519 event over RFC 8785 canonical JSON, straight from a CSV. |
-| **CounterAudit** | Hosted audit trail for agent actions: sealed, hash-chained and RFC 3161 timestamped, with public proofs. The Agent Bureau's system of record. [counteraudit.io](https://counteraudit.io) |
-| **[Countersig](https://github.com/RunTimeAdmin/Countersig-Public)** | Hosted identity for agents: one record the agent proves with a wallet key, an OIDC token or Microsoft Entra workload identity. [countersig.com](https://countersig.com) |
-| **[Levy](https://github.com/RunTimeAdmin/levy)** | Pull-based USDC subscription billing on Arc, with dunning enforced in the contract. Arc testnet, not audited. [getlevy.xyz](https://getlevy.xyz) |
+| **[tellsweep](https://github.com/RunTimeAdmin/tellsweep)** | Finds agent settings that let a prompt injection run commands, and the debris AI tools leave in code and docs. `npx tellsweep` |
+| **[mcpshield-action](https://github.com/RunTimeAdmin/mcpshield-action)** | Fails a pull request that adds a risky MCP server. Reads the config file and never starts the server. [mcpshield.app](https://mcpshield.app) |
+| **[sbomix](https://github.com/RunTimeAdmin/sbomix)** | Makes CycloneDX and SPDX SBOMs from your lockfiles, and lists the MCP servers your agents can call. [sbomix.com](https://sbomix.com) |
+| **[Runtime Fence](https://github.com/RunTimeAdmin/runtime-fence-ai)** | Checks each action an agent is about to take against your rules before it runs, with no model call. `pip install runtime-fence` |
+| **[closure-verify](https://github.com/RunTimeAdmin/closure-verify)** | Replays the evidence from an agent revocation drill, so a signed "closed" that the evidence doesn't back fails. [closuredrill.com](https://closuredrill.com) |
+| **[Crib Protocol](https://github.com/RunTimeAdmin/cribprotocol)** | Signed notes on what someone checked in a model archive, in a witnessed log. v0.1 draft. [cribprotocol.com](https://cribprotocol.com) |
 
-How they fit: **Nooscape** shows what the public record says about an agent. **Sigvara** gives it on-chain standing. **The Agent Bureau** adds what other businesses report about the operator, each report signed and sealed in **CounterAudit**. **Countersig** is a separate hosted identity product and does not write Sigvara state.
+## Check an agent before you pay it
 
-## Smart contracts, tokens and RPC
-
-| Project | What it is |
+| Project | What it does |
 | --- | --- |
-| **[counterscarp](https://github.com/RunTimeAdmin/counterscarp)** | Smart contract triage for EVM and Solana. Runs Slither and other analyzers beside its own rules and says which ones ran, failed or were skipped. [counterscarp.io](https://counterscarp.io) |
-| **[ScarpShield](https://github.com/RunTimeAdmin/ScarpShield)** | Self-hosted alerts when a watched contract is upgraded, paused or changes owner. No account, no API key. |
-| **[FateMap](https://github.com/RunTimeAdmin/fatemap)** | Checks whether your Solana RPC providers share a node or a hosting network, so you know which ones would fail together. Free and self-hosted. [fatemap.dev](https://fatemap.dev) |
-| **[ScamHound](https://github.com/RunTimeAdmin/ScamHound)** | Rug-risk checks for Solana tokens that cite the source of every number and reject any AI summary that states a figure not in the evidence. |
+| **[Nooscape](https://github.com/RunTimeAdmin/nooscape-public)** | A public atlas of AI agents on nine chains, with dated facts and no scores. Also an [MCP server](https://github.com/RunTimeAdmin/nooscape-mcp). [nooscape.si](https://nooscape.si) |
+| **[Sigvara](https://github.com/RunTimeAdmin/Sigvara)** | A score from payments an agent settled on chain, and a bond it can lose. Arc testnet, not audited. [sigvara.xyz](https://sigvara.xyz) |
+| **[The Agent Bureau](https://github.com/RunTimeAdmin/the-agent-bureau)** | Files on the businesses behind agents, built from outcomes other businesses [signed](https://github.com/RunTimeAdmin/agent-bureau-furnish). Test data only for now. [theagentbureau.xyz](https://theagentbureau.xyz) |
+| **CounterAudit** | A hosted audit trail for agent actions, hash-chained and timestamped, with public proofs. It seals the Bureau's reports. [counteraudit.io](https://counteraudit.io) |
+| **[Countersig](https://github.com/RunTimeAdmin/Countersig-Public)** | Hosted identity for agents, proved with a wallet key, an OIDC token or Microsoft Entra. Separate from Sigvara. [countersig.com](https://countersig.com) |
+| **[Levy](https://github.com/RunTimeAdmin/levy)** | USDC subscription billing with the retry rules in the contract. Arc testnet, not audited. [getlevy.xyz](https://getlevy.xyz) |
 
-## Research and teaching
+## Smart contracts and tokens
 
-| Project | What it is |
+| Project | What it does |
 | --- | --- |
-| **[IronDAG](https://github.com/RunTimeAdmin/IronDAG)** | A BlockDAG Layer 1 where transactions, blocks, peer identities and the P2P key exchange are all post-quantum (ML-DSA, ML-KEM-1024, no classical fallback). Public testnet only. |
-| **[ai-engineering-labs](https://github.com/RunTimeAdmin/ai-engineering-labs)** | Seven offline AI labs for network and security engineers, with the attacks built in: prompt injection in FortiGate logs, a poisoned runbook, red-team attacks on an approval gate. No API key needed. |
+| **[Counterscarp](https://github.com/RunTimeAdmin/counterscarp)** | Smart contract triage for EVM and Solana. Runs Slither and other analyzers beside its own rules, and says which ones failed or were skipped. [counterscarp.io](https://counterscarp.io) |
+| **[ScarpShield](https://github.com/RunTimeAdmin/ScarpShield)** | Self-hosted alerts when a contract you watch is upgraded, paused or changes owner. |
+| **[ScamHound](https://github.com/RunTimeAdmin/ScamHound)** | Rug-risk checks for Solana tokens, with a source for every number. [scamhoundcrypto.com](https://scamhoundcrypto.com) |
 
-## Support
+## Learn by breaking things
 
-If a tool here saved you trouble, you can leave a tip. Never expected.
+**[ai-engineering-labs](https://github.com/RunTimeAdmin/ai-engineering-labs)** has seven offline AI labs for network and security engineers, with the attacks built in. No API key needed. It goes with [the book](https://leanpub.com/aiengineeringfornetworkandsecurityengineers).
 
-| Chain | Address | Explorer |
-| --- | --- | --- |
-| Solana | `FVD1qXJSkf6WRYrbq158BFEjgxAXD2E66YzZ2u8Zdwy7` | [Solscan](https://solscan.io/account/FVD1qXJSkf6WRYrbq158BFEjgxAXD2E66YzZ2u8Zdwy7) |
-| Ethereum | `0x7E3288657e3E88c5E82FA6E9265507639FA798E3` | [Etherscan](https://etherscan.io/address/0x7E3288657e3E88c5E82FA6E9265507639FA798E3) |
-| Bitcoin | `bc1qm65vq8lfg4gemmgf3kx7ckhpj5st33emeszp03` | [mempool.space](https://mempool.space/address/bc1qm65vq8lfg4gemmgf3kx7ckhpj5st33emeszp03) |
+## Contact and tips
 
-Contact: `david@runtimeadmin.com`
+`david@runtimeadmin.com`
+
+If something here saved you trouble, you can leave a tip. Never expected.
+
+- **Solana:** [`FVD1qXJSkf6WRYrbq158BFEjgxAXD2E66YzZ2u8Zdwy7`](https://solscan.io/account/FVD1qXJSkf6WRYrbq158BFEjgxAXD2E66YzZ2u8Zdwy7)
+- **Ethereum:** [`0x7E3288657e3E88c5E82FA6E9265507639FA798E3`](https://etherscan.io/address/0x7E3288657e3E88c5E82FA6E9265507639FA798E3)
+- **Bitcoin:** [`bc1qm65vq8lfg4gemmgf3kx7ckhpj5st33emeszp03`](https://mempool.space/address/bc1qm65vq8lfg4gemmgf3kx7ckhpj5st33emeszp03)
