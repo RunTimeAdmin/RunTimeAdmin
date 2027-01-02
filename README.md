@@ -10,7 +10,7 @@
 | --- | --- |
 | **[ColdFreq](https://github.com/RunTimeAdmin/coldfreq-station)** | A messenger built like a Cold War numbers station. Everyone downloads every message, and only the right key opens one. No account, and you can run your own station. Prototype. [coldfreq.com](https://coldfreq.com) |
 | **[IronDAG](https://github.com/RunTimeAdmin/IronDAG)** | A BlockDAG Layer 1 with post-quantum transactions, blocks, peer identities and key exchange. Public testnet only, not audited. [irondag.io](https://irondag.io) |
-| **[FateMap](https://github.com/RunTimeAdmin/fatemap)** | Shows which of your "independent" Solana or EVM RPC providers would fail together. Self-hosted. [fatemap.dev](https://fatemap.dev) |
+| **[FateMap](https://github.com/RunTimeAdmin/fatemap)** | Shows which of your "independent" Solana or EVM RPC providers would fail together. You run it yourself, and a free [live page](https://live.fatemap.dev) tracks Solana and six free RPC endpoints. [fatemap.dev](https://fatemap.dev) |
 
 ## Check your repo and your agents
 
